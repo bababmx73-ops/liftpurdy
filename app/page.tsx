@@ -5,7 +5,7 @@ import About from "@/components/sections/About";
 import Process from "@/components/sections/Process";
 import Testimonials from "@/components/sections/Testimonials";
 import CTA from "@/components/sections/CTA";
-import { SITE, SOCIALS } from "@/lib/constants";
+import { GOOGLE_REVIEWS, SITE, SOCIALS } from "@/lib/constants";
 
 /**
  * Schema.org LocalBusiness — améliore le référencement local
@@ -36,7 +36,8 @@ const localBusinessSchema = {
     { "@type": "City", name: SITE.city },
     { "@type": "Country", name: "France" },
   ],
-  sameAs: SOCIALS.map((social) => social.href),
+  hasMap: GOOGLE_REVIEWS.profileUrl,
+  sameAs: [...SOCIALS.map((social) => social.href), GOOGLE_REVIEWS.profileUrl],
 };
 
 export default function Home() {

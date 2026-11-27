@@ -1,7 +1,7 @@
 import Link from "next/link";
 import type { ComponentPropsWithoutRef, ReactNode } from "react";
 
-type Variant = "primary" | "outline";
+type Variant = "primary" | "outline" | "outline-dark";
 type Size = "md" | "lg";
 
 const base =
@@ -10,6 +10,8 @@ const base =
 const variants: Record<Variant, string> = {
   primary: "bg-accent text-white hover:bg-accent-dark",
   outline: "border border-white/25 text-white hover:border-white/50 hover:bg-white/5",
+  // Pour les sections claires (fond blanc / off-white)
+  "outline-dark": "border border-ink/20 text-ink hover:border-ink/40 hover:bg-ink/5",
 };
 
 const sizes: Record<Size, string> = {

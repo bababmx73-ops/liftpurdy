@@ -45,6 +45,21 @@ export const LOGO = {
   ratio: 480 / 341,
 } as const;
 
+/**
+ * Fiche Google « LIFTPURDY Coaching » (Google Business Profile).
+ * Valeurs relevées le 27 novembre 2026 : à mettre à jour à la main quand la note
+ * ou le nombre d'avis change (aucun script externe, le site reste 100 % statique).
+ * Si `count` vaut 0, la case n'affiche que le bouton « Laisser un avis ».
+ */
+export const GOOGLE_REVIEWS = {
+  rating: 5.0,
+  count: 2,
+  /** Lien direct vers le formulaire d'avis (Google Business Profile > Demander des avis). */
+  reviewUrl: "https://g.page/r/CVUtU4uQYS8uEBM/review",
+  /** Fiche publique sur Google Maps (identifiant CID de la fiche). */
+  profileUrl: "https://www.google.com/maps?cid=3327985923090754901",
+} as const;
+
 /** Réseaux sociaux. */
 export const SOCIALS = [
   { label: "Instagram", href: "https://www.instagram.com/whopurdy" },

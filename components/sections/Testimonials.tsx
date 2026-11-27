@@ -2,6 +2,7 @@ import Image from "next/image";
 import { Quote } from "lucide-react";
 import Reveal from "@/components/ui/Reveal";
 import SectionHeader from "@/components/ui/SectionHeader";
+import GoogleReviews from "@/components/ui/GoogleReviews";
 import { TESTIMONIALS, TRANSFORMATIONS } from "@/lib/constants";
 
 export default function Testimonials() {
@@ -39,6 +40,9 @@ export default function Testimonials() {
             </Reveal>
           ))}
         </div>
+
+        {/* Avis Google — note et nombre d'avis dans lib/constants.ts (GOOGLE_REVIEWS) */}
+        <GoogleReviews className="mt-6" />
 
         {/* Transformations — avant/après, sans légende ni nom, en défilement horizontal */}
         <div className="mt-20">
