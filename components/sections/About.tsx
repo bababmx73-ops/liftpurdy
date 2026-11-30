@@ -27,9 +27,8 @@ export default function About() {
           <Reveal delay={0.08}>
             <div className="mt-7 space-y-5 text-[1.0625rem] leading-relaxed text-muted">
               <p>
-                Diplômé du BPJEPS Activités de la Forme (option musculation)
-                et coach indépendant depuis novembre 2025, je t&apos;emmène à
-                ton prime physique en 6 mois.
+                Diplômé du BPJEPS Activités de la Forme (option musculation),
+                je t&apos;emmène à ton prime physique en 6 mois.
               </p>
               <p>
                 Ancien athlète (BMX Race, surf, rugby, champion de France
